@@ -1,0 +1,60 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "c8eafedd3ed273b1128070ae8105065f",
+    "packages": [
+        {
+            "name": "deliciousbrains/wp-migrations",
+            "version": "2.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/deliciousbrains/wp-migrations.git",
+                "reference": "8a0db725459e1f9af1cef22a39eb430ab2e66097"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/deliciousbrains/wp-migrations/zipball/8a0db725459e1f9af1cef22a39eb430ab2e66097",
+                "reference": "8a0db725459e1f9af1cef22a39eb430ab2e66097",
+                "shasum": ""
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "DeliciousBrains\\WPMigrations\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Delicious Brains",
+                    "email": "nom@deliciousbrains.com",
+                    "homepage": "https://deliciousbrains.com/"
+                }
+            ],
+            "description": "WordPress library for managing database table schema upgrades and data seeding",
+            "support": {
+                "issues": "https://github.com/deliciousbrains/wp-migrations/issues",
+                "source": "https://github.com/deliciousbrains/wp-migrations/tree/2.1.1"
+            },
+            "time": "2026-03-26T13:47:29+00:00",
+            "published-time": "2026-03-26T13:49:45+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=8.1"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
+}

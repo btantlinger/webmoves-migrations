@@ -1,0 +1,23 @@
+{
+  "name": "deliciousbrains/wp-migrations",
+  "description": "WordPress library for managing database table schema upgrades and data seeding",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Delicious Brains",
+      "email": "nom@deliciousbrains.com",
+      "homepage": "https://deliciousbrains.com/"
+    }
+  ],
+  "repositories": [
+    {
+      "type": "git",
+      "url": "https://github.com/polevaultweb/wp-eloquent/"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "DeliciousBrains\\WPMigrations\\": "src/"
+    }
+  }
+}

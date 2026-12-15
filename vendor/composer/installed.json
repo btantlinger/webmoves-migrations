@@ -1,0 +1,48 @@
+{
+    "packages": [
+        {
+            "name": "deliciousbrains/wp-migrations",
+            "version": "2.1.1",
+            "version_normalized": "2.1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/deliciousbrains/wp-migrations.git",
+                "reference": "8a0db725459e1f9af1cef22a39eb430ab2e66097"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/deliciousbrains/wp-migrations/zipball/8a0db725459e1f9af1cef22a39eb430ab2e66097",
+                "reference": "8a0db725459e1f9af1cef22a39eb430ab2e66097",
+                "shasum": ""
+            },
+            "time": "2026-03-26T13:47:29+00:00",
+            "published-time": "2026-03-26T13:49:45+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "DeliciousBrains\\WPMigrations\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Delicious Brains",
+                    "email": "nom@deliciousbrains.com",
+                    "homepage": "https://deliciousbrains.com/"
+                }
+            ],
+            "description": "WordPress library for managing database table schema upgrades and data seeding",
+            "support": {
+                "issues": "https://github.com/deliciousbrains/wp-migrations/issues",
+                "source": "https://github.com/deliciousbrains/wp-migrations/tree/2.1.1"
+            },
+            "install-path": "../deliciousbrains/wp-migrations"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}

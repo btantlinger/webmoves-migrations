@@ -1,0 +1,12 @@
+{
+    "name": "webmoves/webmoves-migrations",
+    "description": "Forward-only, run-once WordPress DB/content migrations run via WP-CLI (wp webmoves migrate). Built on deliciousbrains/wp-migrations.",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1",
+        "deliciousbrains/wp-migrations": "^2.1"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
